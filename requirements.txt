@@ -1,0 +1,3 @@
+# No external packages required.
+# This project uses only Python's built-in standard library.
+# Python 3.x is sufficient to run this project.
